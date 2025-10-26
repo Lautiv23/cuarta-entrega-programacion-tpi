@@ -1,0 +1,148 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f9fc;
+    margin: 0;
+    color: #333;
+}
+.admin-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Encabezado */
+.main-header {
+    background-color: #34495e;
+    color: #fff;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.header-logo-group, .user-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.logo-placeholder {
+    width: 40px; height: 40px;
+    background-color: #fff; border-radius: 50%;
+}
+.school-logo {
+    font-size: 1.5rem; font-weight: 600;
+}
+.logout-btn {
+    padding: 0.6rem 1.2rem;
+    border: 2px solid #fff;
+    background: transparent;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.logout-btn:hover { background: #fff; color: #34495e; }
+
+/* Contenido Principal */
+.main-content {
+    flex-grow: 1;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* Tarjetas de Resumen */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+.card {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+.card h3 {
+    margin-top: 0;
+    color: #34495e;
+    font-size: 1rem; font-weight: 600;
+    text-transform: uppercase;
+}
+.card p {
+    font-size: 2.5rem; font-weight: 700;
+    margin: 0.5rem 0 0 0;
+}
+.total-users p { color: #3498db; }
+.students p { color: #2ecc71; }
+.alumnado p { color: #f39c12; }
+
+/* Gestión de Usuarios */
+.user-management-section {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+.user-management-section h2 {
+    font-size: 1.8rem;
+    color: #2c3e50;
+    border-bottom: 2px solid #34495e;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Barra de Búsqueda (ajustada para el campo único) */
+.search-bar {
+    margin-bottom: 1.5rem;
+}
+#userSearchInput {
+    width: 100%; /* Ahora ocupa todo el ancho */
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-sizing: border-box; /* Asegura que el padding no desborde el width */
+}
+
+/* Tabla */
+.user-table-container {
+    overflow-x: auto;
+}
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+.user-table th, .user-table td {
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+}
+.user-table th {
+    background: #f5f5f5;
+    color: #2c3e50;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+.user-table tbody tr:hover { background: #fcfcfc; }
+
+/* Botones de Acción de Tabla */
+.action-btn {
+    padding: 0.4rem 0.8rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    color: #fff;
+    font-size: 0.9rem;
+    margin-right: 0.5rem;
+}
+.edit-btn { background: #f39c12; }
+.delete-btn { background: #e74c3c; }

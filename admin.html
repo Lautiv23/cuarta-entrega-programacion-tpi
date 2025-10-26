@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Administrador - Colegio Dr. Guevara</title>
+    <link rel="stylesheet" href="styles3.css">
+</head>
+<body>
+    <div class="admin-container">
+        <header class="main-header">
+            <div class="header-content">
+                <div class="header-logo-group">
+                    <div class="logo-placeholder"></div>
+                    <h1 class="school-logo">Admin - Dr. Ernesto Guevara</h1>
+                </div>
+                <div class="user-info">
+                    <button class="logout-btn" id="logoutBtn">Cerrar Sesión</button>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <section class="summary-cards">
+                <div class="card total-users">
+                    <h3>Usuarios Totales</h3>
+                    <p id="totalUsersCount">0</p>
+                </div>
+                <div class="card students">
+                    <h3>Estudiantes</h3>
+                    <p id="studentCount">0</p>
+                </div>
+                <div class="card alumnado">
+                    <h3>Personal Alumnado</h3>
+                    <p id="alumnadoCount">0</p>
+                </div>
+            </section>
+
+            <section class="user-management-section">
+                <h2>Gestión de Usuarios</h2>
+
+                <div class="search-bar">
+                    <input type="text" id="userSearchInput" placeholder="Buscar por DNI o Nombre...">
+                    </div>
+                
+                <div class="user-table-container">
+                    <table class="user-table">
+                        <thead>
+                            <tr>
+                                <th>DNI</th>
+                                <th>Nombre Completo</th>
+                                <th>Curso/Departamento</th>
+                                <th>Rol</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody id="userTableBody">
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="admin.js"></script>
+</body>
+</html>
